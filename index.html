@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerTailor AI - Perfect Your Application</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Standard script tag for html2pdf for maximum compatibility -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        
+        /* Document Styling for Export */
+        .document-preview {
+            font-family: 'Times New Roman', serif;
+            color: #000;
+            line-height: 1.35;
+            background: white;
+            padding: 0.5in;
+            min-height: 10.5in;
+            box-sizing: border-box;
+        }
+
+        .document-preview h1 { 
+            font-size: 18pt; 
+            font-weight: bold; 
+            text-align: center; 
+            border-bottom: 2px solid #000; 
+            margin-bottom: 8pt;
+            padding-bottom: 2pt;
+        }
+        .document-preview h2 { 
+            font-size: 13pt; 
+            font-weight: bold; 
+            margin-top: 12pt; 
+            margin-bottom: 4pt; 
+            border-bottom: 1px solid #666;
+            text-transform: uppercase;
+            letter-spacing: 0.2pt;
+        }
+        .document-preview h3 { 
+            font-size: 11pt; 
+            font-weight: bold; 
+            margin-top: 8pt; 
+            margin-bottom: 2pt; 
+        }
+        .document-preview p { margin-bottom: 6pt; font-size: 10.5pt; }
+        .document-preview ul { margin-bottom: 8pt; padding-left: 14pt; list-style-type: disc; }
+        .document-preview li { margin-bottom: 3pt; font-size: 10.5pt; }
+        .document-preview strong { font-weight: bold; }
+
+        /* Specific fix for html2pdf to handle page breaks correctly */
+        .html2pdf__page-break {
+            display: block;
+            height: 0;
+            page-break-before: always;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

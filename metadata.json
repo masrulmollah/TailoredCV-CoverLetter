@@ -1,0 +1,7 @@
+{
+  "name": "CareerTailor AI",
+  "description": "Tailor your CV and generate compelling cover letters perfectly matched to job descriptions using Gemini 3 Pro AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
