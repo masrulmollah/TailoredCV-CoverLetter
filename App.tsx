@@ -2,10 +2,10 @@
 import React, { useState } from 'react';
 import { Step, FileData, TailorResponse } from './types';
 import { tailorApplication } from './geminiService';
-import Header from './components/Header';
-import FileUploader from './components/FileUploader';
-import ResultsDisplay from './components/ResultsDisplay';
-import LoadingScreen from './components/LoadingScreen';
+import Header from './Header';
+import FileUploader from './FileUploader';
+import ResultsDisplay from './ResultsDisplay';
+import LoadingScreen from './LoadingScreen';
 
 const App: React.FC = () => {
   const [step, setStep] = useState<Step>(Step.UPLOAD_CV);
