@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { Step, FileData, TailorResponse } from './types';
-import { tailorApplication } from './services/geminiService';
+import { tailorApplication } from './geminiService';
 import Header from './components/Header';
 import FileUploader from './components/FileUploader';
 import ResultsDisplay from './components/ResultsDisplay';
